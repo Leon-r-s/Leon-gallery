@@ -2,13 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
+<script>if(location.hostname.endsWith("github.io")){location.replace("https://leon-gallery.pages.dev"+location.pathname.replace("/Leon-gallery","")+location.search+location.hash);}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>イラストのご依頼｜れおんの原画ギャラリー</title>
 <meta property="og:type" content="website">
 <meta property="og:title" content="アイコンイラストのご依頼｜れおんの原画ギャラリー">
 <meta property="og:description" content="お手元の画像を一枚送ってください。それを元に、れおんの絵柄でアイコン用のイラストを描きます。3,000円から。">
-<meta property="og:image" content="https://leon-r-s.github.io/Leon-gallery/assets/og-request.png">
-<meta property="og:url" content="https://leon-r-s.github.io/Leon-gallery/request.html">
+<meta property="og:image" content="https://leon-gallery.pages.dev/assets/og-request.png">
+<meta property="og:url" content="https://leon-gallery.pages.dev/request.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="お手元の画像を一枚送ってください。それを元に、れおんの絵柄でアイコン用のイラストを描きます。3,000円から。">
 <link rel="stylesheet" href="style.css">
@@ -30,7 +31,22 @@
 .sample-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .sample-row img { width: 100%; height: auto; border-radius: 10px; display: block; }
 .back-link { display: block; text-align: center; margin: 24px 0 0; font-size: 0.85rem; color: #a97c5c; }
+.req-section ol.steps { list-style: none; padding: 0; margin: 4px 0 0; }
+.step { display: flex; gap: 14px; align-items: flex-start; position: relative; padding-bottom: 16px; }
+.step:not(:last-child)::before { content: ""; position: absolute; left: 15px; top: 34px; bottom: 0; border-left: 2px dotted #e0c6a8; }
+.step-num { flex: 0 0 32px; height: 32px; border-radius: 50%; background: #e7b98f; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; }
+.step-body { flex: 1; min-width: 0; }
+.req-section .step-title { font-weight: bold; color: #8a5f3e; margin: 4px 0 2px; font-size: 0.95rem; }
+.req-section .step-text { margin: 0; font-size: 0.88rem; line-height: 1.75; }
+.req-section .step-time { text-align: center; background: #fff; border-radius: 12px; padding: 8px; margin: 4px 0 0; }
+.rule-box { background: #fff; border-radius: 14px; padding: 12px 16px; margin: 10px 0; }
+.req-section .rule-title { font-weight: bold; color: #8a5f3e; margin: 0 0 4px; }
+.rule-box p { margin: 4px 0; }
 @media (prefers-color-scheme: dark) {
+  .step-num { background: #b8875f; }
+  .req-section .step-title, .req-section .rule-title { color: #e0b48c; }
+  .req-section .step-time, .rule-box { background: #2a2119; }
+  .step:not(:last-child)::before { border-color: #5a4836; }
   .req-section { background: #34291f; border-color: #4a3b2c; }
   .req-section h2 { color: #e0b48c; }
   .req-section p, .req-section li, .price-table td { color: #ecdfd0; }
@@ -72,21 +88,69 @@
     </table>
     <p class="req-note">小物2つ以上や、そのほかのご希望は、下のお問い合わせからご相談ください。</p>
     <div class="req-buttons">
-      <a class="apply-button base-buy-button" id="base-icon-link" href="https://leolabo.base.shop/items/157402689" target="_blank" rel="noopener">BASEで申し込む</a>
-      <a class="apply-button" href="index.html#contact">メールで申し込む・相談する</a>
+      <a class="apply-button" href="index.html#contact">申し込む・相談する</a>
     </div>
-    <p class="req-note">BASEはカードなどで先にお支払い。メールの場合は、やり取りのあと、銀行振込かPayPayでお支払いいただきます。</p>
+    <p class="req-note">お支払いは、銀行振込かPayPayです。カード払いは準備中です。</p>
   </section>
 
   <section class="req-section">
     <h2>流れ</h2>
-    <ol>
-      <li>BASEでご購入</li>
-      <li>ご購入後、こちらからメールでご連絡します。そのメールへの返信で、元になる画像と、あればご希望を一言（色・雰囲気など）を送ってください</li>
-      <li>下描きを一度お見せします（修正はこの段階で1回）</li>
-      <li>完成した画像を、メールでお渡しします</li>
+    <ol class="steps">
+      <li class="step">
+        <span class="step-num">1</span>
+        <div class="step-body">
+          <p class="step-title">お申し込み</p>
+          <p class="step-text">お問い合わせから「アイコンの依頼」とご連絡ください。<br>一緒に書いてほしいこと: 背景・小物のご希望／<strong>下描きを見たいかどうか</strong></p>
+        </div>
+      </li>
+      <li class="step">
+        <span class="step-num">2</span>
+        <div class="step-body">
+          <p class="step-title">お支払い</p>
+          <p class="step-text">金額とお支払い先をお知らせします。</p>
+        </div>
+      </li>
+      <li class="step">
+        <span class="step-num">3</span>
+        <div class="step-body">
+          <p class="step-title">画像を送る → 制作開始</p>
+          <p class="step-text">元になる画像と、あればご希望を一言（色・雰囲気など）。<br><strong>画像が届いた時点で制作開始</strong>です（制作枠を確保します）。</p>
+        </div>
+      </li>
+      <li class="step">
+        <span class="step-num">4</span>
+        <div class="step-body">
+          <p class="step-title">下描き（ご希望の方だけ）</p>
+          <p class="step-text">下描きをお見せします。</p>
+        </div>
+      </li>
+      <li class="step">
+        <span class="step-num">5</span>
+        <div class="step-body">
+          <p class="step-title">完成・お渡し</p>
+          <p class="step-text">完成した画像を、メールでお渡しします。</p>
+        </div>
+      </li>
     </ol>
-    <p>納期の目安: 画像をいただいてから2週間ほど。</p>
+    <p class="step-time">納期の目安: 画像が届いてから <strong style="white-space:nowrap">2週間ほど</strong></p>
+  </section>
+
+  <section class="req-section">
+    <h2>直しとキャンセル</h2>
+    <div class="rule-box">
+      <p class="rule-title">直し</p>
+      <p><strong>1回まで。</strong>下描きのときか、完成後か、どちらかでお使いください。</p>
+      <p class="req-note">完成後の直しは、色や小さな部分に限ります（構図などの大きな変更はお受けできません）。</p>
+    </div>
+    <div class="rule-box">
+      <p class="rule-title">キャンセルのときの返金</p>
+      <table class="price-table">
+        <tr><td>画像を送る前</td><td class="price">全額</td></tr>
+        <tr><td style="white-space:nowrap">画像を送ったあと</td><td class="price">半額</td></tr>
+        <tr><td>完成後</td><td class="price">キャンセル不可</td></tr>
+      </table>
+      <p class="req-note">返金の振込手数料はご負担ください。イメージと違うときは、直し（1回）でご相談ください。</p>
+    </div>
   </section>
 
   <section class="req-section">
@@ -136,6 +200,8 @@
     <a href="https://note.com/leon_s_lab/n/n5be0cb06c1a2" target="_blank" rel="noopener">どんな人？</a>
     <span class="footer-sep">・</span>
     <a href="https://lit.link/leonslab" target="_blank" rel="noopener">リンク一覧</a>
+    <span class="footer-sep">・</span>
+    <a href="tokushoho.html">特定商取引法に基づく表記</a>
   </p>
   <p>&copy; れおん｜手描きとAI音楽の研究室</p>
 </footer>

@@ -17,7 +17,7 @@ for(const it of items){
   const ext=path.extname(it.image).toLowerCase();const asciiName=`${it.date}${ext}`;
   fs.copyFileSync(path.join(__dirname,'images',it.image),path.join(imgDir,asciiName));
   const name=`毎日一枚 原画（はがきサイズ）｜${it.title}（${jp(it.date)}）`;
-  const desc=[`${jp(it.date)} の、毎日一枚の原画です。`,`タイトル「${it.title}」。`,``,`サイズ: はがきサイズくらい（約10.7×14.5cm）`,`紙に手描き。一点ものです。`,``,`画像は投稿したときのものです。実物は、色味が少し違って見えることがあります。`,``,`毎日一枚、手で描いています。この絵は、その一日です。`,`ほかの日の絵は、原画ギャラリーで見られます。`,`https://leon-r-s.github.io/Leon-gallery/`].join('\n');
+  const desc=[`${jp(it.date)} の、毎日一枚の原画です。`,`タイトル「${it.title}」。`,``,`サイズ: はがきサイズくらい（約10.7×14.5cm）`,`紙に手描き。一点ものです。`,``,`画像は投稿したときのものです。実物は、色味が少し違って見えることがあります。`,``,`毎日一枚、手で描いています。この絵は、その一日です。`,`ほかの日の絵は、原画ギャラリーで見られます。`,`https://leon-gallery.pages.dev/`].join('\n');
   rows.push(['',it.date,name,desc,it.price||2000,1,1,1,order++,'','','','','',asciiName].map(esc).join(','));
 }
 fs.writeFileSync(path.join(out,'new_items.csv'),'﻿'+rows.join('\r\n')+'\r\n','utf8');
