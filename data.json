@@ -1107,6 +1107,474 @@
       "status": "available",
       "note": "",
       "base_url": "https://leolabo.base.shop/items/160257465"
+    },
+    {
+      "id": "2026-09-30",
+      "date": "2026-09-30",
+      "title": "みて！ぐっずなの",
+      "image": "2026-09-30_みて！ぐっずなの.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-10-01",
+      "date": "2026-10-01",
+      "title": "擬人化れおん",
+      "image": "2026-10-01_擬人化れおん.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-10-02",
+      "date": "2026-10-02",
+      "title": "とよさん（きかそん）",
+      "image": "2026-10-02_とよさん（きかそん）_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-03",
+      "date": "2026-10-03",
+      "title": "あやさん（きかそん）",
+      "image": "2026-10-03_あやさん（きかそん）_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-04",
+      "date": "2026-10-04",
+      "title": "べるさん（きかそん）",
+      "image": "2026-10-04_べるさん（きかそん）_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-05",
+      "date": "2026-10-05",
+      "title": "はんなさん（きかそん）",
+      "image": "2026-10-05_はんなさん（きかそん）_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-06",
+      "date": "2026-10-06",
+      "title": "じる先生（きかそん）",
+      "image": "2026-10-06_じる先生（きかそん）_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-07",
+      "date": "2026-10-07",
+      "title": "半熟とまとさん（きかそん）",
+      "image": "2026-10-07_半熟とまとさん（きかそん）_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-08",
+      "date": "2026-10-08",
+      "title": "八木なおさん（きかそん）",
+      "image": "2026-10-08_八木なおさん（きかそん）_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-09",
+      "date": "2026-10-09",
+      "title": "八風さん（きかそん）",
+      "image": "2026-10-09_八風さん（きかそん）_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-10",
+      "date": "2026-10-10",
+      "title": "咲紀さん",
+      "image": "2026-10-10_咲紀さん_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-11",
+      "date": "2026-10-11",
+      "title": "ナナゼロさん",
+      "image": "2026-10-11_ナナゼロさん_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-12",
+      "date": "2026-10-12",
+      "title": "あべゆさん",
+      "image": "2026-10-12_あべゆさん_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-13",
+      "date": "2026-10-13",
+      "title": "ひかるんさん",
+      "image": "2026-10-13_ひかるんさん_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-14",
+      "date": "2026-10-14",
+      "title": "のえさん",
+      "image": "2026-10-14_のえさん_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-15",
+      "date": "2026-10-15",
+      "title": "ヤシロうさぎさん",
+      "image": "2026-10-15_ヤシロうさぎさん_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-16",
+      "date": "2026-10-16",
+      "title": "イノーさん",
+      "image": "2026-10-16_イノーさん_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-17",
+      "date": "2026-10-17",
+      "title": "やつ子さん",
+      "image": "2026-10-17_やつ子さん_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-18",
+      "date": "2026-10-18",
+      "title": "yuriyuriさん",
+      "image": "2026-10-18_yuriyuriさん_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-19",
+      "date": "2026-10-19",
+      "title": "モニカさん",
+      "image": "2026-10-19_モニカさん_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-20",
+      "date": "2026-10-20",
+      "title": "あべゆさん（HB）",
+      "image": "2026-10-20_あべゆさん（HB）_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-21",
+      "date": "2026-10-21",
+      "title": "ミクロマコさん",
+      "image": "2026-10-21_ミクロマコさん_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-22",
+      "date": "2026-10-22",
+      "title": "ロマ子様",
+      "image": "2026-10-22_ロマ子様_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-23",
+      "date": "2026-10-23",
+      "title": "りとまる",
+      "image": "2026-10-23_りとまる.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-10-24",
+      "date": "2026-10-24",
+      "title": "しょうさん",
+      "image": "2026-10-24_しょうさん_相談.jpg",
+      "price": 2000,
+      "status": "consult",
+      "note": ""
+    },
+    {
+      "id": "2026-10-25",
+      "date": "2026-10-25",
+      "title": "たたずむ",
+      "image": "2026-10-25_たたずむ.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-10-26",
+      "date": "2026-10-26",
+      "title": "ほほえみ",
+      "image": "2026-10-26_ほほえみ.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-10-27",
+      "date": "2026-10-27",
+      "title": "やったー！",
+      "image": "2026-10-27_やったー！.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-10-28",
+      "date": "2026-10-28",
+      "title": "ハロウィンこはく",
+      "image": "2026-10-28_ハロウィンこはく.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-10-29",
+      "date": "2026-10-29",
+      "title": "ヒナタグチ",
+      "image": "2026-10-29_ヒナタグチ_非売品.jpg",
+      "price": 2000,
+      "status": "notforsale",
+      "note": ""
+    },
+    {
+      "id": "2026-10-30",
+      "date": "2026-10-30",
+      "title": "ハロウィンISAQ",
+      "image": "2026-10-30_ハロウィンISAQ.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-10-31",
+      "date": "2026-10-31",
+      "title": "ハロウィン！！",
+      "image": "2026-10-31_ハロウィン！！.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-01",
+      "date": "2026-11-01",
+      "title": "ふくろう",
+      "image": "2026-11-01_ふくろう.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-02",
+      "date": "2026-11-02",
+      "title": "花を見る",
+      "image": "2026-11-02_花を見る.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-03",
+      "date": "2026-11-03",
+      "title": "きつねさん",
+      "image": "2026-11-03_きつねさん.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-04",
+      "date": "2026-11-04",
+      "title": "ハロウィンの余韻",
+      "image": "2026-11-04_ハロウィンの余韻.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-05",
+      "date": "2026-11-05",
+      "title": "しっとりほっそり",
+      "image": "2026-11-05_しっとりほっそり.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-06",
+      "date": "2026-11-06",
+      "title": "かえる",
+      "image": "2026-11-06_かえる.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-07",
+      "date": "2026-11-07",
+      "title": "うさぎとかめ",
+      "image": "2026-11-07_うさぎとかめ.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-08",
+      "date": "2026-11-08",
+      "title": "ちいさいこはく",
+      "image": "2026-11-08_ちいさいこはく.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-09",
+      "date": "2026-11-09",
+      "title": "こはくとなにか",
+      "image": "2026-11-09_こはくとなにか.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-10",
+      "date": "2026-11-10",
+      "title": "こはくゲームになる",
+      "image": "2026-11-10_こはくゲームになる.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-11",
+      "date": "2026-11-11",
+      "title": "ひよこはく",
+      "image": "2026-11-11_ひよこはく.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-12",
+      "date": "2026-11-12",
+      "title": "不思議な子と",
+      "image": "2026-11-12_不思議な子と.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-13",
+      "date": "2026-11-13",
+      "title": "ねおち",
+      "image": "2026-11-13_ねおち.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-14",
+      "date": "2026-11-14",
+      "title": "龍と",
+      "image": "2026-11-14_龍と.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-15",
+      "date": "2026-11-15",
+      "title": "よろこぶ",
+      "image": "2026-11-15_よろこぶ.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-16",
+      "date": "2026-11-16",
+      "title": "４！",
+      "image": "2026-11-16_４！.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-17",
+      "date": "2026-11-17",
+      "title": "３！",
+      "image": "2026-11-17_３！.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-18",
+      "date": "2026-11-18",
+      "title": "２！",
+      "image": "2026-11-18_２！.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-19",
+      "date": "2026-11-19",
+      "title": "１！",
+      "image": "2026-11-19_１！.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
+    },
+    {
+      "id": "2026-11-28",
+      "date": "2026-11-28",
+      "title": "大阪にて",
+      "image": "2026-11-28_大阪にて.jpg",
+      "price": 2000,
+      "status": "available",
+      "note": ""
     }
   ]
 }

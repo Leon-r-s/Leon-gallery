@@ -3,10 +3,11 @@
 //   node base-csv.js
 // → base_upload/new_items.csv と base_upload/new_images.zip ができる。
 //   それをBASEの「CSV商品管理」でアップロードする。
-// 「登録していない」の判定 = data.json に base_url が無く、売約済みでもない作品。
+// 「登録していない」の判定 = data.json に base_url が無く、販売中(available)の作品。
+// 相談(consult)・非売品(notforsale)・売約済み(sold)はBASEに出さない。
 const fs=require('fs'),path=require('path'),{execSync}=require('child_process');
 const d=JSON.parse(fs.readFileSync(path.join(__dirname,'data.json'),'utf8'));
-const items=d.items.filter(i=>i.status!=='sold'&&!i.base_url).sort((a,b)=>a.date.localeCompare(b.date));
+const items=d.items.filter(i=>i.status==='available'&&!i.base_url).sort((a,b)=>a.date.localeCompare(b.date));
 if(!items.length){console.log('新しく登録する作品はありません（全部、BASEのリンクが付いています）。');process.exit(0);}
 const out=path.join(__dirname,'base_upload');const imgDir=path.join(out,'new_images');
 fs.rmSync(imgDir,{recursive:true,force:true});fs.mkdirSync(imgDir,{recursive:true});

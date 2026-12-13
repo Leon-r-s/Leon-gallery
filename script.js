@@ -137,6 +137,7 @@ function openModal(item) {
     priceEl.classList.add('hidden');
     if (sizeEl) sizeEl.classList.add('hidden');
     baseLink.classList.add('hidden');
+    document.getElementById('modal-consult-link').classList.add('hidden');
     if (item.status === 'sold') {
       soldMsg.classList.remove('hidden');
       soldBadge.classList.remove('hidden');
@@ -151,9 +152,30 @@ function openModal(item) {
   priceEl.classList.remove('hidden');
   if (sizeEl) sizeEl.classList.remove('hidden');
 
+  // 相談・非売品の絵は、値段のかわりに一言を出す
+  const consultLink = document.getElementById('modal-consult-link');
+  consultLink.classList.add('hidden');
+  priceEl.classList.remove('price-text');
+  if (item.status === 'consult') {
+    priceEl.textContent = '購入のご相談を受け付けています';
+    priceEl.classList.add('price-text');
+    consultLink.classList.remove('hidden');
+    consultLink.onclick = (e) => {
+      e.preventDefault();
+      closeModal();
+      const msg = document.getElementById('form-message');
+      if (msg && !msg.value.trim()) {
+        msg.value = `${formatDate(item.date)}「${item.title}」の購入について\n`;
+      }
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    };
+  } else if (item.status === 'notforsale') {
+    priceEl.textContent = 'この絵は非売品です';
+    priceEl.classList.add('price-text');
+  }
 
-  // BASEに登録済みの作品なら、購入ボタンを出す
-  if (item.base_url && item.status !== 'sold') {
+  // BASEに登録済みの作品なら、購入ボタンを出す（販売中の絵だけ）
+  if (item.base_url && item.status === 'available') {
     baseLink.href = item.base_url;
     baseLink.classList.remove('hidden');
   } else {

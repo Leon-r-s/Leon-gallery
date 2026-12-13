@@ -405,6 +405,14 @@ main {
   background: #688c6c;
 }
 
+.consult-button {
+  margin-top: 0;
+}
+
+.modal-price.price-text {
+  font-size: 0.95rem;
+}
+
 .or-divider {
   text-align: center;
   font-size: 0.8rem;
