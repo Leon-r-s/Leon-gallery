@@ -458,3 +458,17 @@ main {
   .contact-lead { color: #cbb8a3; }
   .form-input { background: #2a221c; border-color: #4a3b2c; color: #ecdfd0; }
 }
+
+/* デジタルの絵（NFTミントサイト）へのバナー */
+.nft-banner { display: block; max-width: 600px; margin: 20px auto 0; background: #eef8f1; border: 1px solid #cfe6d6; border-radius: 16px; padding: 12px; text-decoration: none; color: #4f6b58; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.nft-banner:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(80, 120, 90, 0.15); }
+.nft-thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.nft-thumbs img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; }
+.nft-text { display: block; margin-top: 10px; line-height: 1.6; }
+.nft-title { display: block; font-family: "Yomogi", cursive; font-size: 1.15rem; color: #5a8f6a; }
+.nft-lead { display: block; font-size: 0.85rem; }
+.nft-go { display: inline-block; margin-top: 6px; font-size: 0.85rem; background: #7a9e7e; color: #fff; padding: 4px 14px; border-radius: 999px; }
+@media (prefers-color-scheme: dark) {
+  .nft-banner { background: #24302a; border-color: #3a4c40; color: #cfe0d4; }
+  .nft-title { color: #9cc9a8; }
+}
